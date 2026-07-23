@@ -2,7 +2,7 @@ SYMMETRY LAB — PRESS KIT
 ========================
 
 Online version: https://symmetrylab.app/press/
-App Store:      https://apps.apple.com/us/app/symmetry-lab/id327084012
+App Store:      https://apps.apple.com/app/id327084738?pt=264080&ct=email_kit&mt=8
 
 
 THE PITCH
@@ -27,7 +27,7 @@ Category       Graphics & Design
 Editions       Symmetry Lab (paid, full feature set) · Symmetry Lab Basic (free)
 Released       Originally 2009, updated continually
 Age rating     4+
-App Store      https://apps.apple.com/us/app/symmetry-lab/id327084012
+App Store      https://apps.apple.com/app/id327084738?pt=264080&ct=email_kit&mt=8
 Website        https://symmetrylab.app
 Press contact  lukebradfordapps@gmail.com
 

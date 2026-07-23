@@ -1,6 +1,6 @@
 # symmetrylab.app
 
-Static marketing site for [Symmetry Lab](https://apps.apple.com/us/app/symmetry-lab/id327084012),
+Static marketing site for [Symmetry Lab](https://apps.apple.com/app/id327084738),
 an iOS drawing app for symmetrical patterns.
 
 - Plain HTML, CSS, and JavaScript. No build step, no framework, no bundler.
