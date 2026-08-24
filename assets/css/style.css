@@ -224,9 +224,6 @@ section { padding-block: var(--space-6); }
 
 /* -- what-it-does ---------------------------------------------------------- */
 
-.about {
-  border-top: 1px solid var(--rule);
-}
 .about__eyebrow {
   font-family: var(--font-display);
   font-size: 0.75rem;
@@ -252,12 +249,20 @@ section { padding-block: var(--space-6); }
   font-size: 0.875rem;
   color: var(--ink-dim);
 }
+.pricing__title {
+  caption-side: top;
+  text-align: left;
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: var(--space-2);
+}
 .pricing th,
 .pricing td {
   text-align: left;
-  padding: 0.35rem 0;
+  padding: 0.3rem 0;
   font-weight: 400;
-  border-bottom: 1px solid var(--rule);
 }
 .pricing th {
   color: var(--ink-muted);
@@ -268,12 +273,9 @@ section { padding-block: var(--space-6); }
   color: var(--ink);
   font-variant-numeric: tabular-nums;
 }
-.pricing tr:last-child th,
-.pricing tr:last-child td { border-bottom: 0; }
 
 /* -- screenshots ----------------------------------------------------------- */
 
-.shots { border-top: 1px solid var(--rule); }
 .shots__row {
   list-style: none;
   margin: 0;
@@ -287,9 +289,8 @@ section { padding-block: var(--space-6); }
   border-radius: var(--radius-md);
   overflow: hidden;
   background: var(--bg-elev);
-  box-shadow:
-    0 20px 50px rgba(0, 0, 0, 0.45),
-    0 0 0 1px var(--rule) inset;
+  border: 1px solid var(--rule-strong);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
 }
 .shots__item img { width: 100%; height: auto; display: block; }
 @media (max-width: 720px) {
@@ -310,7 +311,6 @@ section { padding-block: var(--space-6); }
 
 /* -- features -------------------------------------------------------------- */
 
-.features { border-top: 1px solid var(--rule); }
 .features__heading {
   margin-bottom: var(--space-5);
   max-width: 20ch;
@@ -318,9 +318,7 @@ section { padding-block: var(--space-6); }
 .features__list { list-style: none; padding: 0; margin: 0; }
 .features__item {
   padding-block: var(--space-3);
-  border-top: 1px solid var(--rule);
 }
-.features__item:last-child { border-bottom: 1px solid var(--rule); }
 .features__body {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
@@ -346,7 +344,6 @@ section { padding-block: var(--space-6); }
 /* -- footer ---------------------------------------------------------------- */
 
 .site-footer {
-  border-top: 1px solid var(--rule);
   padding-block: var(--space-5);
   color: var(--ink-muted);
   font-family: var(--font-display);
