@@ -248,6 +248,7 @@ section { padding-block: var(--space-6); }
 }
 .about__lead + .about__lead { margin-top: var(--space-3); color: var(--ink-dim); }
 .about__lead.about__lead--bright { color: var(--ink); }
+.about__lead.about__lead--dim { color: var(--ink-dim); }
 
 /* -- pricing table --------------------------------------------------------- */
 
