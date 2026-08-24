@@ -9,7 +9,7 @@
   --bg-elev:      #0d0d0f;
   --ink:          #f0ebe2;
   --ink-dim:      #a9a49b;
-  --ink-muted:    #6d6a62;
+  --ink-muted:    #7d7a71;  /* WCAG AA on #000 (4.9:1) and on card #0d0d0f (4.5:1) */
   --rule:         #1c1c20;
   --rule-strong:  #2e2e34;
 
@@ -135,6 +135,15 @@ section { padding-block: var(--space-6); }
   width: 28px; height: 28px;
   border-radius: 7px;
 }
+.site-header__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  font-family: var(--font-display);
+  font-size: 0.9375rem;
+}
+.site-header__nav a { color: var(--ink-dim); }
+.site-header__nav a:hover { color: var(--ink); }
 
 /* -- hero ------------------------------------------------------------------ */
 
@@ -341,6 +350,53 @@ section { padding-block: var(--space-6); }
   .features__body { grid-template-columns: 1fr; gap: var(--space-1); }
 }
 
+/* -- testimonials ---------------------------------------------------------- */
+
+.quotes__grid {
+  list-style: none;
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+}
+@media (max-width: 720px) {
+  .quotes__grid { grid-template-columns: 1fr; }
+}
+.quote {
+  margin: 0;
+  padding: var(--space-3);
+  background: var(--bg-elev);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-md);
+}
+.quote blockquote {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.quote figcaption {
+  margin-top: var(--space-2);
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+.quote .stars {
+  color: var(--ink-dim);
+  letter-spacing: 0.08em;
+}
+
+/* -- closing call to action ------------------------------------------------ */
+
+.cta { text-align: center; }
+.cta__lead {
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  line-height: 1.42;
+  max-width: var(--measure);
+  margin: 0 auto var(--space-4);
+}
+
 /* -- footer ---------------------------------------------------------------- */
 
 .site-footer {
@@ -443,4 +499,14 @@ section { padding-block: var(--space-6); }
   position: absolute; width: 1px; height: 1px; padding: 0;
   overflow: hidden; clip: rect(0 0 0 0);
   white-space: nowrap; border: 0;
+}
+
+/* A skip link that hides visually but reveals itself when focused by keyboard. */
+.sr-only:focus, .sr-only:focus-visible {
+  position: fixed; top: 0.5rem; left: 0.5rem;
+  width: auto; height: auto; clip: auto;
+  padding: 0.5rem 0.9rem;
+  background: var(--bg-elev); color: var(--ink);
+  border: 1px solid var(--rule-strong); border-radius: var(--radius-sm);
+  z-index: 10;
 }
