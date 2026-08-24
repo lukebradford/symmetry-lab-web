@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Symmetry Lab — Create beautiful symmetrical art</title>
+  <title>Symmetry Lab</title>
   <meta name="description" content="An iOS drawing app that turns simple strokes into intricate symmetrical patterns. Up to 128-fold symmetry, an all-new color system with custom gradients, and no artistic skill required.">
 
   <meta property="og:title" content="Symmetry Lab">
@@ -22,8 +22,6 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/icon-32.png">
   <link rel="apple-touch-icon" href="/assets/images/icon-180.png">
 
-  <link rel="preconnect" href="https://symmetry-lab.kit.com" crossorigin>
-  <link rel="dns-prefetch" href="https://symmetry-lab.kit.com">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
@@ -36,11 +34,6 @@
       <img src="/assets/images/icon.png" alt="" width="28" height="28">
       <span>Symmetry Lab</span>
     </a>
-    <nav class="site-header__nav" aria-label="Primary">
-      <a href="#what">What it does</a>
-      <a href="#features">Features</a>
-      <a href="#signup">Updates</a>
-    </nav>
   </div>
 </header>
 
@@ -95,90 +88,92 @@
     </div>
   </section>
 
+  <!-- SCREENSHOTS -->
+  <section class="shots" aria-label="Screenshots from Symmetry Lab">
+    <div class="container">
+      <ul class="shots__row">
+        <li class="shots__item">
+          <img src="/assets/images/screenshots/symmetry-lab-01-radial.jpg" width="640" height="1390" loading="lazy" decoding="async" alt="A radial burst of mirrored strokes forming a symmetrical bloom.">
+        </li>
+        <li class="shots__item">
+          <img src="/assets/images/screenshots/symmetry-lab-02-color.jpg" width="640" height="1390" loading="lazy" decoding="async" alt="A vivid gradient pattern painted with Symmetry Lab's color system.">
+        </li>
+        <li class="shots__item">
+          <img src="/assets/images/screenshots/symmetry-lab-03-variety.jpg" width="640" height="1390" loading="lazy" decoding="async" alt="An intricate multi-layered design showing the variety of patterns possible.">
+        </li>
+        <li class="shots__item">
+          <img src="/assets/images/screenshots/symmetry-lab-04-symmetry-dial.jpg" width="640" height="1390" loading="lazy" decoding="async" alt="The symmetry dial being used to increase the fold count of a pattern.">
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <!-- FEATURES -->
   <section id="features" class="features">
     <div class="container">
       <h2 class="features__heading">Features</h2>
-      <ol class="features__list">
+      <ul class="features__list">
         <li class="features__item">
-          <span class="features__num">01</span>
           <div class="features__body">
             <h3 class="features__title">Up to 128-fold symmetry</h3>
-            <p class="features__desc">Rotational and mirrored. Start simple; increase symmetry to watch a line bloom into a wheel of reflections.</p>
+            <p class="features__desc">Rotational and mirrored. Start simple, or increase symmetry to watch a line bloom into a complex wheel of reflections.</p>
           </div>
         </li>
         <li class="features__item">
-          <span class="features__num">02</span>
-          <div class="features__body">
-            <h3 class="features__title">A deep well of brushes</h3>
-            <p class="features__desc">Create unique textures with jagged, dot, square, and linear brushes for an endless variety of patterns.</p>
-          </div>
-        </li>
-        <li class="features__item">
-          <span class="features__num">03</span>
           <div class="features__body">
             <h3 class="features__title">A flexible color system</h3>
             <p class="features__desc">Paint on black or paper backgrounds, build custom gradients, and choose any color you can imagine — including dynamic palettes (rainbow, fire, and ice) that shift as the stroke travels.</p>
           </div>
         </li>
         <li class="features__item">
-          <span class="features__num">04</span>
           <div class="features__body">
             <h3 class="features__title">Snap-to-grid modes</h3>
             <p class="features__desc">Align each stroke to a geometric grid (square, hexagonal, and more), for patterns that feel almost engineered.</p>
           </div>
         </li>
         <li class="features__item">
-          <span class="features__num">05</span>
           <div class="features__body">
             <h3 class="features__title">An autonomous mode</h3>
             <p class="features__desc">A pattern generator that draws on its own. Press play and watch a hypnotic progression of symmetrical art.</p>
           </div>
         </li>
         <li class="features__item">
-          <span class="features__num">06</span>
+          <div class="features__body">
+            <h3 class="features__title">Unique brushes</h3>
+            <p class="features__desc">Create unique textures with jagged, dot, square, and linear brushes for an endless variety of patterns.</p>
+          </div>
+        </li>
+        <li class="features__item">
           <div class="features__body">
             <h3 class="features__title">Share anywhere</h3>
             <p class="features__desc">Send to Photos, Instagram, Messages, AirDrop — straight from iOS, no accounts, no cloud.</p>
           </div>
         </li>
-      </ol>
+      </ul>
     </div>
   </section>
 
   <!-- PRICING -->
   <section class="about">
     <div class="container">
-      <p class="about__eyebrow">Free &amp; Pro</p>
+      <p class="about__eyebrow">Free and Pro</p>
       <p class="about__lead">
         Free to download and draw. Custom colors, black and paper backgrounds, and up
         to 32-fold symmetry are free with Symmetry Lab.
       </p>
       <p class="about__lead about__lead--bright">Symmetry Lab Pro adds gradients
         (including rainbow, fire, ice, and custom gradients) and up to 128-fold symmetry,
-        along with presets and time lapse video export.
-        $1.99 a month, $9.99 a year, or $19.99 once. No ads, no accounts, nothing stored
+        along with presets and time lapse video export. No ads, no accounts, nothing stored
         in the cloud.
       </p>
-    </div>
-  </section>
-
-  <!-- SIGNUP -->
-  <section id="signup" class="signup">
-    <div class="container">
-      <div class="signup__inner" data-signup>
-        <h2 class="signup__heading">The color system just landed</h2>
-        <p class="signup__copy">
-          I’m still adding features throughout 2026. Sign up to hear what’s next —
-          no more than a few emails a year.
-        </p>
-        <a class="signup-btn"
-           data-formkit-toggle="cb0bc8368b"
-           href="https://symmetry-lab.kit.com/cb0bc8368b">
-          Get updates by email
-        </a>
-        <p class="signup__sign">— Luke</p>
-      </div>
+      <table class="pricing">
+        <caption class="sr-only">Symmetry Lab Pro pricing</caption>
+        <tbody>
+          <tr><th scope="row">Monthly</th><td>$1.99</td></tr>
+          <tr><th scope="row">Yearly</th><td>$9.99</td></tr>
+          <tr><th scope="row">One time</th><td>$19.99</td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
@@ -196,6 +191,5 @@
   </div>
 </footer>
 
-<script src="/assets/js/main.js" defer></script>
 </body>
 </html>
